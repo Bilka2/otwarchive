@@ -16,9 +16,7 @@ Capybara.configure do |config|
   # Capybara 2.x behavior: match rendered text, squish whitespace by default.
   config.default_normalize_ws = true
 
-  # Capybara 3.x changes the default server to Puma; we have WEBRick
-  # so we'll stick with that for now.
-  config.server = :webrick
+  config.server = :puma
 
   # Make server accessible from the outside world. Note that we don't use
   # CAPYBARA_HOST here because this is the IP that the server binds to, not the
